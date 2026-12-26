@@ -1,0 +1,6 @@
+*.keystore
+*.jks
+dist/
+win/third/
+__pycache__/
+*.idsig
